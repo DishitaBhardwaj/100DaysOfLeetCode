@@ -18,4 +18,4 @@ Java
 Time: O(n)
 
 ## Status
-In Progress
+Completed
